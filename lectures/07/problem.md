@@ -420,7 +420,7 @@ API Gateway・Lambda を単体でテストする方法は、[simplechat/README.m
 3. 使ったモデル（`terraform output model_id`）の入力・出力の単価を、[Amazon Bedrock の料金ページ](https://aws.amazon.com/bedrock/pricing/) で調べます
 4. 推論の月額 = 質問数 ×（入力トークン数 × 入力単価 ＋ 出力トークン数 × 出力単価）で計算します
 
-Lambda・API Gateway・CloudFront・S3・CloudWatch Logs にも、利用量に応じた料金がかかります。無料利用枠を引く前の金額で計算し、無料利用枠の条件は別に確かめます。
+  ・API Gateway・CloudFront・S3・CloudWatch Logs にも、利用量に応じた料金がかかります。無料利用枠を引く前の金額で計算し、無料利用枠の条件は別に確かめます。
 
 ### 実装の進め方
 
